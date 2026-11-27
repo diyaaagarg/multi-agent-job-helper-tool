@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+uploads/
+.DS_Store
+outbox/
+.secret_key
+app/frontend_dist/
+frontend/node_modules/
+frontend/*.tsbuildinfo
